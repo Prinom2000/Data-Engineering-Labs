@@ -1,0 +1,5 @@
+txn_id,customer_id,quarter,order_total
+T01,C001,Q1,15000
+T02,C002,Q1,8500
+T03,C003,Q1,42000
+T04,C005,Q1,21000

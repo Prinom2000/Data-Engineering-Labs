@@ -1,0 +1,7 @@
+[
+  {"city": "Dhaka", "region": "Central", "store_count": 12, "manager": "S. Mahmud"},
+  {"city": "Chattogram", "region": "South-East", "store_count": 5, "manager": "K. Alam"},
+  {"city": "Sylhet", "region": "North-East", "store_count": 3, "manager": "R. Begum"},
+  {"city": "Khulna", "region": "South-West", "store_count": 3, "manager": "T. Das"},
+  {"city": "Rajshahi", "region": "North-West", "store_count": 2, "manager": "M. Haque"}
+]

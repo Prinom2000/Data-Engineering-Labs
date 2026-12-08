@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<loyalty_tiers>
+  <tier>
+    <membership_tier>Bronze</membership_tier>
+    <discount_pct>2</discount_pct>
+    <free_shipping>False</free_shipping>
+  </tier>
+  <tier>
+    <membership_tier>Silver</membership_tier>
+    <discount_pct>5</discount_pct>
+    <free_shipping>False</free_shipping>
+  </tier>
+  <tier>
+    <membership_tier>Gold</membership_tier>
+    <discount_pct>10</discount_pct>
+    <free_shipping>True</free_shipping>
+  </tier>
+  <tier>
+    <membership_tier>Platinum</membership_tier>
+    <discount_pct>15</discount_pct>
+    <free_shipping>True</free_shipping>
+  </tier>
+</loyalty_tiers>
