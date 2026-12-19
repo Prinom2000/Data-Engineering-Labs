@@ -5,3 +5,5 @@ scipy
 plotly
 seaborn
 nbformat
+statsmodels
+ipykernel
